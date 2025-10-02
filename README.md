@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DummyShop - E-commerce Demo
+
+A simple e-commerce demo built with Next.js and DummyJSON API, featuring product listing, product details, and cart functionality.
+
+## Features
+
+- Browse products with infinite scroll
+- View detailed product information
+- Add/remove items from cart
+- Persistent cart state using localStorage
+- Responsive design
 
 ## Getting Started
 
-First, run the development server:
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   npm install
+   # or
+   yarn
+   ```
+3. Run the development server:
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   ```
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Tech Stack
+
+- [Next.js](https://nextjs.org/) - React framework
+- [TypeScript](https://www.typescriptlang.org/) - Type safety
+- [Zustand](https://github.com/pmndrs/zustand) - State management
+- [Tailwind CSS](https://tailwindcss.com/) - Styling
+- [DummyJSON](https://dummyjson.com/) - Mock API data
+
+## Project Structure
+
+```
+src/
+  app/                    # App router pages
+    cart/                 # Cart page
+    products/[id]/        # Product detail page
+    layout.tsx            # Root layout
+    page.tsx              # Home page
+  components/             # Reusable components
+  store/                  # State management
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Known Limitations
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Cart state is only persisted in localStorage (clears when browser data is cleared)
+- No user authentication
+- No real payment processing
+- Limited error handling for API failures
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Future Improvements
 
-## Learn More
+- Add product search and filtering
+- Implement user authentication
+- Add product categories
+- Add product reviews
+- Improve loading states
+- Add tests
 
-To learn more about Next.js, take a look at the following resources:
+## License
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
